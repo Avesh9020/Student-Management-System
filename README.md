@@ -94,3 +94,14 @@ python .\Src\main.py
 ## Author
 
 Developed as a Python and MySQL project.
+
+## Project Screenshots
+
+### 1. Main Menu
+![Main Menu](images/main_menu.png)
+
+### 2. Student Records
+![Student Records](images/student_records.png)
+
+### 3. MySQL Database
+![MySQL Students Table](images/mysql_students_table.png)
